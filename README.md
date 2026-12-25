@@ -6,16 +6,16 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1F6FEB&center=true&vCenter=true&width=600&lines=AI%2FML+%26+Systems+Engineering;Quantitative+Research+%26+Trading+Systems;Game+Development+%26+XR" alt="AI/ML & Systems Engineering • Quantitative Research • Game Development"/>
 </a>
 
-Building **data-driven software, financial risk systems, and sensor-integrated** interactive experiences.
+I build software for **AI, financial markets, and interactive systems**.
 
 <a href="https://github.com/ArnavJain2005">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/arnavxjain/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:jainarnav107@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/>
@@ -29,7 +29,7 @@ Building **data-driven software, financial risk systems, and sensor-integrated**
 
 ## About Me
 
-A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, quantitative research, software engineering, and game development**. I work with **Python, C++, C#, SQL, Embedded C, and Assembly**, and have applied these languages and tools to machine learning, data-driven systems, embedded development, and interactive software. My interests include **systematic trading, financial markets, algorithmic systems, and XR/game development**, with an emphasis on practical engineering, experimentation, and evidence-based iteration.
+I'm a third-year Cyber Physical Systems Engineering student. I build **real-time speech and document processing tools**, **trading and risk systems**, and **sensor-driven games**. My recent work includes streaming audio over WebSockets, checking invoice data against business rules, and writing combat logic in C++.
 
 ---
 
@@ -41,19 +41,19 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
       <h3><a href="https://github.com/ArnavJain2005/Bellwether">Bellwether</a></h3>
       Automated trading backend for election prediction markets, running on live Kalshi, Polymarket and SIG APIs. It has a 12-stage risk gate, idempotent orders and 3,201 tests, and is deployed on Azure.<br/><br/>
       <b>Top 4.5%, SIG Predictions Cup 2026</b><br/><br/>
-      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/-asyncio-3776AB?style=flat-square"/>
-      <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-      <img src="https://img.shields.io/badge/-Azure-0078D4?style=flat-square"/>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/-asyncio-3776AB?style=flat-square" alt="asyncio"/>
+      <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+      <img src="https://img.shields.io/badge/-Azure-0078D4?style=flat-square" alt="Azure"/>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ArnavJain2005/PHYS-XR">PHYS-XR</a></h3>
       A VR game whose AI agent reacts to a physical ESP32 sensor station. Its decision engine uses deterministic, traceable C# rules, backed by 382 headless C# tests and 53 firmware tests.<br/><br/>
       <b>Research paper in progress</b><br/><br/>
-      <img src="https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white"/>
-      <img src="https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-      <img src="https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
-      <img src="https://img.shields.io/badge/-Meta_Quest_3-0467DF?style=flat-square&logo=meta&logoColor=white"/>
+      <img src="https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
+      <img src="https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
+      <img src="https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
+      <img src="https://img.shields.io/badge/-Meta_Quest_3-0467DF?style=flat-square&logo=meta&logoColor=white" alt="Meta Quest 3"/>
     </td>
   </tr>
   <tr>
@@ -61,16 +61,16 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
       <h3><a href="https://github.com/ArnavJain2005/RippleGuard">RippleGuard</a></h3>
       Payment-abuse detection built on behavioural and transaction-graph features. Adding the graph features raised precision from 65.1% to 68.7% and cut flash-sale false positives by 51.9%.<br/><br/>
       <b>Razorpay AI Buildathon 2026</b><br/><br/>
-      <img src="https://img.shields.io/badge/-XGBoost-189C37?style=flat-square"/>
-      <img src="https://img.shields.io/badge/-NetworkX-FF6B35?style=flat-square"/>
-      <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/-XGBoost-189C37?style=flat-square" alt="XGBoost"/>
+      <img src="https://img.shields.io/badge/-NetworkX-FF6B35?style=flat-square" alt="NetworkX"/>
+      <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ArnavJain2005/Vortex">Vortex</a></h3>
       IMU-only 6-DoF pose estimation with a 15-state error-state Kalman filter. It has 521 tests, gets 8.1% lower error than the baseline on held-out data, and ships as a Docker image.<br/><br/>
       <b>Samsung PRISM XR Hackathon 2026</b><br/><br/>
-      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
     </td>
   </tr>
 </table>
@@ -80,7 +80,7 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,cs,java,pytorch,sklearn,opencv,fastapi,sqlite,docker,azure,githubactions,unity,arduino,git,vscode,latex&perline=9" alt="Core tools"/>
+  <img src="https://skillicons.dev/icons?i=py,cpp,cs,js,react,pytorch,sklearn,opencv,fastapi,sqlite,postgres,docker,azure,githubactions,unity,arduino,cmake,git,vscode,latex&perline=10" alt="Core tools"/>
 </p>
 
 <details open>
@@ -98,12 +98,10 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
     <td>
       <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
       <img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-      <img src="https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white" alt="C"/>
       <img src="https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
+      <img src="https://img.shields.io/badge/-JavaScript-735C00?style=flat-square" alt="JavaScript"/>
       <img src="https://img.shields.io/badge/-SQL-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQL"/>
-      <img src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
       <img src="https://img.shields.io/badge/-Embedded_C-00599C?style=flat-square&logo=c&logoColor=white" alt="Embedded C"/>
-      <img src="https://img.shields.io/badge/-Assembly-0091BD?style=flat-square&logo=arm&logoColor=white" alt="Assembly"/>
     </td>
   </tr>
 
@@ -119,7 +117,14 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
       <img src="https://img.shields.io/badge/-Tool_Calling-6E40C9?style=flat-square" alt="Tool Calling"/>
       <img src="https://img.shields.io/badge/-Sentence_Transformers-FF6F00?style=flat-square&logo=huggingface&logoColor=white" alt="Sentence Transformers"/>
       <img src="https://img.shields.io/badge/-Qwen--VL-6950EF?style=flat-square&logo=qwen&logoColor=white" alt="Qwen-VL"/>
-      <img src="https://img.shields.io/badge/-Whisper-412991?style=flat-square" alt="Whisper"/>
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>Speech & Audio</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-Sarvam_AI-4737A4?style=flat-square" alt="Sarvam AI"/>
+      <img src="https://img.shields.io/badge/-Whisper_(via_sherpa--onnx)-334155?style=flat-square" alt="Whisper (via sherpa-onnx)"/>
     </td>
   </tr>
 
@@ -131,8 +136,8 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
       <img src="https://img.shields.io/badge/-Embeddings-1F6FEB?style=flat-square" alt="Embeddings"/>
       <img src="https://img.shields.io/badge/-Hybrid_Retrieval-1F6FEB?style=flat-square" alt="Hybrid Retrieval"/>
       <img src="https://img.shields.io/badge/-RRF_Fusion-8250DF?style=flat-square" alt="Reciprocal Rank Fusion"/>
-      <img src="https://img.shields.io/badge/-Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j"/>
       <img src="https://img.shields.io/badge/-Knowledge_Graphs-238636?style=flat-square" alt="Knowledge Graphs"/>
+      <img src="https://img.shields.io/badge/-Neo4j_(Cypher_coursework)-28648C?style=flat-square" alt="Neo4j (Cypher coursework)"/>
       <img src="https://img.shields.io/badge/-NetworkX-FF6B35?style=flat-square" alt="NetworkX"/>
     </td>
   </tr>
@@ -176,6 +181,15 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
   </tr>
 
   <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-React-126580?style=flat-square" alt="React"/>
+      <img src="https://img.shields.io/badge/-Vite-6446BB?style=flat-square" alt="Vite"/>
+      <img src="https://img.shields.io/badge/-OpenCV.js-3B57A6?style=flat-square" alt="OpenCV.js"/>
+    </td>
+  </tr>
+
+  <tr>
     <td><b>Backend, APIs & Databases</b></td>
     <td>
       <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
@@ -184,10 +198,9 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
       <img src="https://img.shields.io/badge/-WebSockets-010101?style=flat-square" alt="WebSockets"/>
       <img src="https://img.shields.io/badge/-REST_APIs-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST APIs"/>
       <img src="https://img.shields.io/badge/-Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"/>
-      <img src="https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
       <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-      <img src="https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
-      <img src="https://img.shields.io/badge/-Convex-EE342F?style=flat-square&logo=convex&logoColor=white" alt="Convex"/>
+      <img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/-Supabase_Realtime-187658?style=flat-square" alt="Supabase Realtime"/>
     </td>
   </tr>
 
@@ -207,6 +220,7 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
     <td>
       <img src="https://img.shields.io/badge/-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
       <img src="https://img.shields.io/badge/-Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff"/>
+      <img src="https://img.shields.io/badge/-Node.js_test_runner-397336?style=flat-square" alt="Node.js test runner"/>
     </td>
   </tr>
 
@@ -248,6 +262,7 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
     <td><b>Tools</b></td>
     <td>
       <img src="https://img.shields.io/badge/-Git-F03C2E?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+      <img src="https://img.shields.io/badge/-CMake-064F8C?style=flat-square" alt="CMake"/>
       <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
       <img src="https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square" alt="VS Code"/>
       <img src="https://img.shields.io/badge/-Arduino_IDE-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino IDE"/>
@@ -275,7 +290,7 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ArnavJain2005&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&title_color=1F6FEB&icon_color=1F6FEB" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnavJain2005&layout=compact&hide_border=true&theme=transparent&title_color=1F6FEB" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnavJain2005&layout=compact&hide=c,java,assembly&hide_border=true&theme=transparent&title_color=1F6FEB" alt="Top languages"/>
 
 <a href="https://github.com/ArnavJain2005">
   <img src="https://streak-stats.demolab.com?user=ArnavJain2005&theme=transparent&hide_border=true&ring=1F6FEB&fire=1F6FEB&currStreakLabel=1F6FEB" alt="Streak stats"/>
@@ -285,7 +300,6 @@ A 3rd year Cyber Physical Systems Engineering student interested in **AI/ML, qua
 
 </div>
 
-<!-- Needs .github/workflows/snake.yml (see snake.yml) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArnavJain2005/ArnavJain2005/output/github-contribution-grid-snake-dark.svg?v=2"/>
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/ArnavJain2005/ArnavJain2005/output/github-contribution-grid-snake.svg?v=2"/>

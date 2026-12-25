@@ -287,18 +287,18 @@ I'm a third-year Cyber Physical Systems Engineering student. I build **real-time
 
 ## GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArnavJain2005&theme=github_dark" alt="GitHub stats"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ArnavJain2005&theme=github_dark&exclude=Java,C,Assembly" alt="Top languages by commit"/>
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ArnavJain2005&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&title_color=1F6FEB&icon_color=1F6FEB" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnavJain2005&layout=compact&hide=c,java,assembly&hide_border=true&theme=transparent&title_color=1F6FEB" alt="Top languages"/>
-
-<a href="https://github.com/ArnavJain2005">
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=ArnavJain2005&theme=transparent&hide_border=true&ring=1F6FEB&fire=1F6FEB&currStreakLabel=1F6FEB" alt="Streak stats"/>
-</a>
+</p>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArnavJain2005&bg_color=00000000&color=7D8590&line=1F6FEB&point=1F6FEB&area=true&hide_border=true" alt="Contribution activity graph"/>
-
-</div>
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ArnavJain2005&theme=github_dark" alt="Contributions over the past year"/>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArnavJain2005/ArnavJain2005/output/github-contribution-grid-snake-dark.svg?v=2"/>
